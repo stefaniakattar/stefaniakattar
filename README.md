@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**stefaniakattar/stefaniakattar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Stefania!
 
-Here are some ideas to get you started:
+I'm an engineering student at Purdue University's John Martinson Honors College interested in electrical and computer engineering, embedded systems, robotics, and semiconductor technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Former Engineering Intern at Boeing
+- Founded and led my FIRST Robotics team's electrical subteam
+- Helped build a full-scale Van's RV-12 aircraft through TeenFlight Portland
+- NCWIT Aspirations in Computing Oregon Winner
+- Seeking Summer 2027 engineering internships
+
+## Technical Interests
+
+- Embedded Systems
+- Electrical and Computer Engineering
+- Semiconductor Technology
+- Robotics and Autonomous Systems
+- Computer Architecture
+- Edge AI and TinyML
+
+## Languages & Tools
+
+- C
+- Python
+- Java
+- JavaScript
+- Arduino
+- Raspberry Pi
+
+## Currently Learning
+
+- Embedded programming
+- Sensor integration and signal processing
+- Hardware-software integration
+- Digital hardware design
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/stefania-k/)
